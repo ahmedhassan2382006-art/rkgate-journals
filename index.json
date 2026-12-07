@@ -3,8 +3,8 @@
  "description": "مكتبة عربية: الدوريات والمجلات - نصوص UTF-8",
  "generated": "2026-12-07",
  "source": "نصوص عربية بصيغة UTF-8 من archive.org (نسخ OCR لطبعات قبل 1930 في الغالب)، ومجموعة OpenITI (مشروع KITAB)، وويكي مصدر، ومشروع Constitute للدستابات. تجميع: مكتبة أبو، دفعة 7 ديسمبر 2026.",
- "total_books": 652,
- "total_bytes": 820233562,
+ "total_books": 748,
+ "total_bytes": 872716556,
  "layout": "مستويين: مجلد لكل حرف لاتيني (a-z) فيه الكتب اللي اسم ملفها اللاتيني يبدأ بالحرف ده بعد شيل البادئة al-. الكتب اللي اسمها مش لاتيني تتجمع في مجلد _. اسم الملف: slug لاتيني من العنوان + رقم الكتاب الفريد (5 أرقام) يمنع أي تصادم. العنوان والمؤلف بالعربي كاملين في index.json.",
  "quality_note": "مؤشر جودة القراءة (0-1) مقتبس من فحص OCR في المصدر؛ كل الكتب التي لها مؤشر أقل من 0.5. الكتب بدون مؤشر نصوص كاملة من OpenITI أو ويكي مصدر أو نصوص رسمية.",
  "books_with_quality_index": 652,
@@ -3138,10 +3138,161 @@
    ]
   },
   {
-   "name": "b",
-   "books": 1,
-   "bytes": 1516193,
+   "name": "a",
+   "books": 10,
+   "bytes": 4598599,
    "files": [
+    {
+     "title": "الأكاديمية مجلة أكاديمية المملكة المغربية العدد 01ا",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 250948,
+     "bytes": 444405,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/al-akadymya-mjla-akadymya-almmlka-almghrbya-aladd-01a-34378.txt"
+    },
+    {
+     "title": "الأكاديمية مجلة أكاديمية المملكة المغربية العدد 02",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 517541,
+     "bytes": 833745,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/al-akadymya-mjla-akadymya-almmlka-almghrbya-aladd-02-35567.txt"
+    },
+    {
+     "title": "الانتخابات البرلمانية - مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 559177,
+     "bytes": 979282,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/al-antkhabat-albrlmanya-mrkz-msr-almhrwsa-40629.txt"
+    },
+    {
+     "title": "الأقليات الإسلامية- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 469056,
+     "bytes": 828485,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/al-aqlyat-alislamya-mrkz-msr-almhrwsa-40628.txt"
+    },
+    {
+     "title": "العرب والنظام العالمى الجديد- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 294179,
+     "bytes": 520941,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/al-arb-walnzam-alaalma-aljdyd-mrkz-msr-almhrwsa-40638.txt"
+    },
+    {
+     "title": "الايضاح والتبيان في المكيال والميزان",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 35452,
+     "bytes": 62320,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/al-aydah-waltbyan-fy-almkyal-walmyzan-39345.txt"
+    },
+    {
+     "title": "عمدة الكتاب و عدة ذوي الألباب",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 129248,
+     "bytes": 222595,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/amda-alktab-w-ada-dhwy-alalbab-39363.txt"
+    },
+    {
+     "title": "آراء وأفكار ألفاظ نشوار المحاضرة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 7399,
+     "bytes": 12958,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/ara-wafkar-alfaz-nshwar-almhadra-40664.txt"
+    },
+    {
+     "title": "عثور الجدود على النقود",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 23935,
+     "bytes": 41953,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/athwr-aljdwd-ala-alnqwd-40673.txt"
+    },
+    {
+     "title": "أوروبا الموحدة- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 367119,
+     "bytes": 651915,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/awrwba-almwhda-mrkz-msr-almhrwsa-40627.txt"
+    }
+   ]
+  },
+  {
+   "name": "b",
+   "books": 5,
+   "bytes": 2736765,
+   "files": [
+    {
+     "title": "البطالة- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 458742,
+     "bytes": 811718,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "b/al-btala-mrkz-msr-almhrwsa-39342.txt"
+    },
+    {
+     "title": "البيئة- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 207709,
+     "bytes": 365627,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "b/al-bya-mrkz-msr-almhrwsa-40630.txt"
+    },
     {
      "title": "البيان مجلة علمية ادبية طبية صناعية - السنة الأولى",
      "author": "العدد المجلد",
@@ -3153,13 +3304,37 @@
      "section": "دوريات ومجلات",
      "collection": "library-part4",
      "path": "b/al-byan-mjla-almya-adbya-tbya-snaaya-alsna-alawla-24888.txt"
+    },
+    {
+     "title": "البيمارستانات الإسلامية في العصور الوسطى",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 16126,
+     "bytes": 28426,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "b/al-bymarstanat-alislamya-fy-alaswr-alwsta-38071.txt"
+    },
+    {
+     "title": "بعض المكتبات القيمة الخاصة التي كانت بمصر في هذا العصر واندثرت",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 8405,
+     "bytes": 14801,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "b/bad-almktbat-alqyma-alkhasa-alty-kant-bmsr-fy-hdha-alasr-wan-39351.txt"
     }
    ]
   },
   {
    "name": "d",
-   "books": 6,
-   "bytes": 8183862,
+   "books": 10,
+   "bytes": 9246168,
    "files": [
     {
      "title": "الدر النضيد في إخلاص كلمة التوحيد - الشوكاني - مطبعة المنار - مصر؛ 1340-1921",
@@ -3232,14 +3407,74 @@
      "section": "دوريات ومجلات",
      "collection": "library-part4",
      "path": "d/al-dya-mjla-almya-adbya-shya-snaaya-alsna-althanya-24894.txt"
+    },
+    {
+     "title": "دعوة للنشر في مجلة كراسات تربويَّة العلميَّة المحكمة، العدد السابع( 07) يناير 20",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 3588,
+     "bytes": 6253,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/dawa-llnshr-fy-mjla-krasat-trbwya-alalmya-almhkma-aladd-alsa-40659.txt"
+    },
+    {
+     "title": "ضبط وتحقيق الألفاظ الاصطلاحية التاريخية الواردة في كتاب مفاتيح العلوم للخوارزمي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 114941,
+     "bytes": 197667,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/dbt-wthqyq-alalfaz-alastlahya-altarykhya-alwarda-fy-ktab-mfa-40672.txt"
+    },
+    {
+     "title": "دراسة لبعض الوثائق تتعلق ببيع وشراء خيول من العصر المملوكي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 60127,
+     "bytes": 104453,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/drasa-lbad-alwthaq-ttalq-bbya-wshra-khywl-mn-alasr-almmlwky-39357.txt"
+    },
+    {
+     "title": "ديوان المثقب العبدي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 452701,
+     "bytes": 753933,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/dywan-almthqb-alabdy-39358.txt"
     }
    ]
   },
   {
    "name": "h",
-   "books": 5,
-   "bytes": 8852526,
+   "books": 11,
+   "bytes": 12593691,
    "files": [
+    {
+     "title": "الهداية عـدد 03...10 11 1995",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 317645,
+     "bytes": 553231,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/al-hdaya-add-03-10-11-1995-38062.txt"
+    },
     {
      "title": "الهلال",
      "author": "العدد المجلد",
@@ -3299,13 +3534,92 @@
      "section": "دوريات ومجلات",
      "collection": "library-part3",
      "path": "h/al-hlal-alsna-altasaa-22496.txt"
+    },
+    {
+     "title": "الحنين إلى الأوطان لابن المرزبان",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 60213,
+     "bytes": 101056,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/al-hnyn-ila-alawtan-labn-almrzban-39347.txt"
+    },
+    {
+     "title": "الحوار العربى الأوروبى- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 529425,
+     "bytes": 942246,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/al-hwar-alarba-alawrwba-mrkz-msr-almhrwsa-39343.txt"
+    },
+    {
+     "title": "هجرة العقول العربية-البيئة والتلوث.",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 761376,
+     "bytes": 1348968,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/hjra-alaqwl-alarbya-albya-waltlwth-40648.txt"
+    },
+    {
+     "title": "هجرة ...و استيطان- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 403392,
+     "bytes": 698459,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/hjra-w-astytan-mrkz-msr-almhrwsa-40647.txt"
+    },
+    {
+     "title": "حقائق عن عبدالرحمن الجبرتي مستمدة من وثائق المحكمة الشرعية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 56065,
+     "bytes": 97205,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/hqaq-an-abdalrhmn-aljbrty-mstmda-mn-wthaq-almhkma-alshraya-40671.txt"
+    }
+   ]
+  },
+  {
+   "name": "i",
+   "books": 1,
+   "bytes": 172676,
+   "files": [
+    {
+     "title": "الإسلام والممالك الإسلامية بالحبشة في العصور الوسطى",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 99586,
+     "bytes": 172676,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "i/al-islam-walmmalk-alislamya-balhbsha-fy-alaswr-alwsta-40665.txt"
     }
    ]
   },
   {
    "name": "j",
-   "books": 128,
-   "bytes": 59854481,
+   "books": 129,
+   "bytes": 60150895,
    "files": [
     {
      "title": "الجامعة العثمانية - الجزء الأول - السنة الأولى",
@@ -3390,6 +3704,18 @@
      "section": "دوريات ومجلات",
      "collection": "library-part2",
      "path": "j/al-jamaa-aljz-althalth-ashr-alsna-alawla-24028.txt"
+    },
+    {
+     "title": "الجات- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 166203,
+     "bytes": 296414,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "j/al-jat-mrkz-msr-almhrwsa-40633.txt"
     },
     {
      "title": "الجنان - السنة الأولى",
@@ -4846,6 +5172,145 @@
    ]
   },
   {
+   "name": "k",
+   "books": 11,
+   "bytes": 2230059,
+   "files": [
+    {
+     "title": "الكارمية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 7285,
+     "bytes": 12734,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/al-karmya-40668.txt"
+    },
+    {
+     "title": "الكلم العربية في اللغى الغربية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 11632,
+     "bytes": 20183,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/al-klm-alarbya-fy-allgha-alghrbya-40669.txt"
+    },
+    {
+     "title": "الكشاف الوطني للدوريات السعودية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 961321,
+     "bytes": 1596473,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/al-kshaf-alwtny-lldwryat-alsawdya-40649.txt"
+    },
+    {
+     "title": "خانات بغداد من القرن التاسع وحتى مطلع القرن العشرين",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 39640,
+     "bytes": 67213,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/khanat-bghdad-mn-alqrn-altasa-whta-mtla-alqrn-alashryn-39356.txt"
+    },
+    {
+     "title": "كتاب الألِفات لابن خالويه",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 34300,
+     "bytes": 60276,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-alalfat-labn-khalwyh-39366.txt"
+    },
+    {
+     "title": "كتاب الأزمنة لقطرب",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 89451,
+     "bytes": 152657,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-alazmna-lqtrb-39365.txt"
+    },
+    {
+     "title": "كتاب الخط للزجاجي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 67990,
+     "bytes": 117407,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-alkht-llzjajy-39367.txt"
+    },
+    {
+     "title": "كتاب السلاح لابن سلام",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 44208,
+     "bytes": 75785,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-alslah-labn-slam-39368.txt"
+    },
+    {
+     "title": "كتاب السماح في أخبار الرماح",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 23955,
+     "bytes": 42391,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-alsmah-fy-akhbar-alrmah-39369.txt"
+    },
+    {
+     "title": "كتاب استعارة أعضاء الإنسان",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 31035,
+     "bytes": 53179,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-astaara-aada-alinsan-39364.txt"
+    },
+    {
+     "title": "كتابة الأعلام الأعجمية بحروف عربية ابن خلدون وكتابة الأعلام الأعجمية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 18081,
+     "bytes": 31761,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktaba-alaalam-alaajmya-bhrwf-arbya-abn-khldwn-wktaba-alaalam-40674.txt"
+    }
+   ]
+  },
+  {
    "name": "l",
    "books": 2,
    "bytes": 3116982,
@@ -4878,8 +5343,8 @@
   },
   {
    "name": "m",
-   "books": 233,
-   "bytes": 142839938,
+   "books": 265,
+   "bytes": 172738844,
    "files": [
     {
      "title": "al-Manār. v.1",
@@ -5314,6 +5779,30 @@
      "path": "m/al-mjla-almdrsya-alsna-althanya-24897.txt"
     },
     {
+     "title": "المكتبات وهواة الكتب في أسبانيا الإسلامية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 31496,
+     "bytes": 54496,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mktbat-whwaa-alktb-fy-asbanya-alislamya-39349.txt"
+    },
+    {
+     "title": "الملابس في العراق خلال العصور العباسية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 41666,
+     "bytes": 71905,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mlabs-fy-alaraq-khlal-alaswr-alabasya-40670.txt"
+    },
+    {
      "title": "المنار - المجلد العاشر",
      "author": "العدد المجلد",
      "year": "1907",
@@ -5348,6 +5837,18 @@
      "section": "دوريات ومجلات",
      "collection": "library-part2",
      "path": "m/al-mnar-almjld-alraba-ashr-23934.txt"
+    },
+    {
+     "title": "المنقول والمدلول في الأفكار والمعارف الجيولوجية عند العرب",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 47342,
+     "bytes": 83463,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mnqwl-walmdlwl-fy-alafkar-walmaarf-aljywlwjya-and-alarb-39350.txt"
     },
     {
      "title": "المقتطف - المجلد العشرون",
@@ -5458,6 +5959,42 @@
      "path": "m/al-mqttf-almjld-althany-walashrwn-25011.txt"
     },
     {
+     "title": "المياه فى المنطقة العربية- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 440235,
+     "bytes": 777589,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-myah-fa-almntqa-alarbya-mrkz-msr-almhrwsa-40639.txt"
+    },
+    {
+     "title": "ما ذكره الكوفيون من الادغام",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 50191,
+     "bytes": 87793,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/ma-dhkrh-alkwfywn-mn-aladgham-39370.txt"
+    },
+    {
+     "title": "محمد عبدالله عنان والجنة الغاربة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 30113,
+     "bytes": 52286,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mhmd-abdallh-anan-waljna-algharba-40675.txt"
+    },
+    {
      "title": "مجلة الأرغول - السنة الأولى",
      "author": "العدد المجلد",
      "year": "1894",
@@ -5468,6 +6005,114 @@
      "section": "دوريات ومجلات",
      "collection": "library-part4",
      "path": "m/mjla-alarghwl-alsna-alawla-24899.txt"
+    },
+    {
+     "title": "مجلة ( الايمان) الإسلامية. ابو بكر القادري العددان 1 و2",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 102076,
+     "bytes": 181121,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-alayman-alislamya-abw-bkr-alqadry-aladdan-1-w2-35438.txt"
+    },
+    {
+     "title": "مجلة الأزهر الشريف المجلد 65 سنة 1413 هـ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1731174,
+     "bytes": 3057453,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-alazhr-alshryf-almjld-65-sna-1413-h-40651.txt"
+    },
+    {
+     "title": "مجلة الأزهر الشريف المجلد 66 سنة 1414 هـ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1591426,
+     "bytes": 2800198,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-alazhr-alshryf-almjld-66-sna-1414-h-40652.txt"
+    },
+    {
+     "title": "مجلة الأزهر الشريف المجلد 68 سنة 1416 هـ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2022554,
+     "bytes": 3501695,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-alazhr-alshryf-almjld-68-sna-1416-h-40653.txt"
+    },
+    {
+     "title": "مجلة الأزهر الشريف المجلد 69 سنة 1417 هـ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1834416,
+     "bytes": 3162347,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-alazhr-alshryf-almjld-69-sna-1417-h-40654.txt"
+    },
+    {
+     "title": "مجلة الأزهر الشريف المجلد 70 سنة 1418 هـ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1848855,
+     "bytes": 3200201,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-alazhr-alshryf-almjld-70-sna-1418-h-40655.txt"
+    },
+    {
+     "title": "مجلة الأزهر الشريف المجلد 71 سنة 1419 هـ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1650891,
+     "bytes": 2849896,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-alazhr-alshryf-almjld-71-sna-1419-h-40656.txt"
+    },
+    {
+     "title": "مجلة الأزهر الشريف المجلد 72 سنة 1420 هـ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1736013,
+     "bytes": 2958894,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-alazhr-alshryf-almjld-72-sna-1420-h-40657.txt"
+    },
+    {
+     "title": "‎⁨مجلة البلاغ الأسبوعي ١٣٤٦ هـ العدد 052⁩",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 117804,
+     "bytes": 207745,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-alblagh-alasbway-1346-h-aladd-052-39403.txt"
     },
     {
      "title": "مجلة البيان",
@@ -6346,6 +6991,18 @@
      "path": "m/mjla-alhlal-al-hilal-magazine-22568.txt"
     },
     {
+     "title": "مجلة الجغرافيا",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 43900,
+     "bytes": 76914,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-aljghrafya-35432.txt"
+    },
+    {
      "title": "مجلة المفتاح عام 1900",
      "author": "العدد المجلد",
      "year": "1900",
@@ -6572,6 +7229,18 @@
      "section": "دوريات ومجلات",
      "collection": "library-part4",
      "path": "m/mjla-almqttf-al-muqtataf-magazine-25088.txt"
+    },
+    {
+     "title": "‎⁨مجلة المؤرخ المصري 02⁩",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 381847,
+     "bytes": 662096,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-almrkh-almsry-02-35502.txt"
     },
     {
      "title": "مجلة المسرح العدد 01",
@@ -7630,6 +8299,18 @@
      "path": "m/mjla-almswr-aljmaa-18-mayw-1928-aladd-188-compressed-24990.txt"
     },
     {
+     "title": "مجلة الرائد",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 131618,
+     "bytes": 232349,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-alrad-35434.txt"
+    },
+    {
      "title": "مجلة الصمود السنة الساىسة العدد81 ربيع الأول 1434هـ 2013",
      "author": "العدد المجلد",
      "year": "201",
@@ -7640,6 +8321,42 @@
      "section": "دوريات ومجلات",
      "collection": "library-part4",
      "path": "m/mjla-alsmwd-alsna-alsaasa-aladd81-rbya-alawl-1434h-2013-24901.txt"
+    },
+    {
+     "title": "مجلة ذوات الظاهرة الداعشية الأسباب والمخارج العدد 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 523613,
+     "bytes": 918203,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-dhwat-alzahra-aldaashya-alasbab-walmkharj-aladd-01-35439.txt"
+    },
+    {
+     "title": "مجلة كنانيش العدد 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 352973,
+     "bytes": 595844,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-knanysh-aladd-01-35435.txt"
+    },
+    {
+     "title": "مجلة معهد المخطوطات",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 451124,
+     "bytes": 780731,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-mahd-almkhtwtat-35436.txt"
     },
     {
      "title": "مجلة مصر الحديثة المصورة 25 أكتوبر 1927",
@@ -7676,6 +8393,205 @@
      "section": "دوريات ومجلات",
      "collection": "library-part4",
      "path": "m/mjla-msr-alhdytha-almswra-nwfmbr-1927-24994.txt"
+    },
+    {
+     "title": "مجلة يِا بُشْرَى العدد االثاني ( 02) 29 جمادي الأول 1441",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 42158,
+     "bytes": 74829,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-ya-bshra-aladd-aalthany-02-29-jmady-alawl-1441-35437.txt"
+    },
+    {
+     "title": "مجلة يِا بُشْرَى العدد الثالث ( 03) 13 جمادي الآخر 1441",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 46024,
+     "bytes": 81300,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-ya-bshra-aladd-althalth-03-13-jmady-alakhr-1441-38065.txt"
+    },
+    {
+     "title": "مختارات من ملفات التيار الاسلامى- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 476935,
+     "bytes": 847788,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mkhtarat-mn-mlfat-altyar-alaslama-mrkz-msr-almhrwsa-40642.txt"
+    },
+    {
+     "title": "من قواعد التحقيق العلمي توثيق عنوان المخطوط وتحقيق اسم مؤلفه",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 37431,
+     "bytes": 65994,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mn-qwaad-althqyq-alalmy-twthyq-anwan-almkhtwt-wthqyq-asm-mlf-39375.txt"
+    },
+    {
+     "title": "من تجربتي في تحقيق نسبة الكتاب وتوثيق عنوانه",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 26303,
+     "bytes": 45718,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mn-tjrbty-fy-thqyq-nsba-alktab-wtwthyq-anwanh-39374.txt"
+    },
+    {
+     "title": "مركز مصر المحروسة - الارهاب والتطرف",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 407547,
+     "bytes": 719296,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mrkz-msr-almhrwsa-alarhab-walttrf-40643.txt"
+    },
+    {
+     "title": "مركز مصر المحروسة- الاسلاميون والعنف",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 483892,
+     "bytes": 844799,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mrkz-msr-almhrwsa-alaslamywn-walanf-40644.txt"
+    },
+    {
+     "title": "مركز مصر المحروسة- التعليم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 367851,
+     "bytes": 650552,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mrkz-msr-almhrwsa-altalym-40645.txt"
+    },
+    {
+     "title": "مصادر ابن بسام في كتابه الذخيرة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 71083,
+     "bytes": 121562,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/msadr-abn-bsam-fy-ktabh-aldhkhyra-39372.txt"
+    },
+    {
+     "title": "مصادر دراسة الحروب الصليبية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 67639,
+     "bytes": 93271,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/msadr-drasa-alhrwb-alslybya-39373.txt"
+    },
+    {
+     "title": "مسألة في الاستفهام بـ أم و أو لأبي اليمن الكندي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 23696,
+     "bytes": 40578,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/msala-fy-alastfham-b-am-w-aw-laby-alymn-alkndy-39371.txt"
+    }
+   ]
+  },
+  {
+   "name": "n",
+   "books": 5,
+   "bytes": 2841259,
+   "files": [
+    {
+     "title": "النظام العالمى الجديد - مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 425094,
+     "bytes": 753953,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "n/al-nzam-alaalma-aljdyd-mrkz-msr-almhrwsa-40640.txt"
+    },
+    {
+     "title": "نص في ضبط الكتب وتصحيحها وذكر الرمز والاصطلاحات الواردة فيها للعلامة بدر الدين ا",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 26525,
+     "bytes": 46621,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "n/ns-fy-dbt-alktb-wtshyhha-wdhkr-alrmz-walastlahat-alwarda-fyh-39376.txt"
+    },
+    {
+     "title": "نشرة الايداع",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 765214,
+     "bytes": 1240721,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "n/nshra-alaydaa-35433.txt"
+    },
+    {
+     "title": "نصوص من كتاب مفقود سير الملوك للشعبي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 8285,
+     "bytes": 14547,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "n/nsws-mn-ktab-mfqwd-syr-almlwk-llshaby-35453.txt"
+    },
+    {
+     "title": "نزاعات الحدود فى الخليج العربى- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 442826,
+     "bytes": 785417,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "n/nzaaat-alhdwd-fa-alkhlyj-alarba-mrkz-msr-almhrwsa-40646.txt"
     }
    ]
   },
@@ -7699,10 +8615,84 @@
    ]
   },
   {
-   "name": "s",
-   "books": 12,
-   "bytes": 37004368,
+   "name": "q",
+   "books": 1,
+   "bytes": 88974,
    "files": [
+    {
+     "title": "القدس في شعر القرن السادس للهجرة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 50815,
+     "bytes": 88974,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "q/al-qds-fy-shar-alqrn-alsads-llhjra-39348.txt"
+    }
+   ]
+  },
+  {
+   "name": "r",
+   "books": 3,
+   "bytes": 279553,
+   "files": [
+    {
+     "title": "رحلة مغربي إلى حضرموت عام ٨٦٥هـ ١٤٦٠م",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 88231,
+     "bytes": 154679,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "r/rhla-mghrby-ila-hdrmwt-aam-865h-1460m-39359.txt"
+    },
+    {
+     "title": "رسالة ابن قتيبة في الخط والقلم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 35955,
+     "bytes": 62649,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "r/rsala-abn-qtyba-fy-alkht-walqlm-39360.txt"
+    },
+    {
+     "title": "رسالة في قلع الآثار عن الثياب وغيرها",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 35241,
+     "bytes": 62225,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "r/rsala-fy-qla-alathar-an-althyab-wghyrha-39361.txt"
+    }
+   ]
+  },
+  {
+   "name": "s",
+   "books": 16,
+   "bytes": 38313551,
+   "files": [
+    {
+     "title": "الشاهد العدل في القضاء الإسلامي دراسة تاريخية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 42052,
+     "bytes": 72434,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/al-shahd-aladl-fy-alqda-alislamy-drasa-tarykhya-38072.txt"
+    },
     {
      "title": "السنة العاشرة من مجلة المشرق",
      "author": "العدد المجلد",
@@ -7824,6 +8814,30 @@
      "path": "s/al-sna-althanya-mn-mjla-almshrq-25102.txt"
     },
     {
+     "title": "السوق العربية المشتركة- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 365962,
+     "bytes": 651372,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/al-swq-alarbya-almshtrka-mrkz-msr-almhrwsa-40636.txt"
+    },
+    {
+     "title": "السوق الشرق أوسطية- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 276095,
+     "bytes": 495017,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/al-swq-alshrq-awstya-mrkz-msr-almhrwsa-40635.txt"
+    },
+    {
      "title": "شرح مجلة الأحكام العدلية (الدولة العثمانية) - محمد المحاسني - طبعات نادرة و قديمة و ملونة",
      "author": "العدد المجلد",
      "year": "1927",
@@ -7834,6 +8848,18 @@
      "section": "دوريات ومجلات",
      "collection": "library-part4",
      "path": "s/shrh-mjla-alahkam-aladlya-aldwla-alathmanya-mhmd-almhasny-tb-24898.txt"
+    },
+    {
+     "title": "صناعة الأحبار والليق والأصباغ فصول من مخطوطة قطف الأزهار",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 51987,
+     "bytes": 90360,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/snaaa-alahbar-wallyq-walasbagh-fswl-mn-mkhtwta-qtf-alazhar-39362.txt"
     },
     {
      "title": "سوانح فتاة نشر مجلة الهلال مي زيادة",
@@ -7851,9 +8877,21 @@
   },
   {
    "name": "t",
-   "books": 3,
-   "bytes": 1823323,
+   "books": 14,
+   "bytes": 5586544,
    "files": [
+    {
+     "title": "التعاون المتوسطى- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 418882,
+     "bytes": 746044,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-taawn-almtwsta-mrkz-msr-almhrwsa-40631.txt"
+    },
     {
      "title": "الطبيب مجلة طبية علمية صناعية - السنة الأولى",
      "author": "العدد المجلد",
@@ -7865,6 +8903,18 @@
      "section": "دوريات ومجلات",
      "collection": "library-part4",
      "path": "t/al-tbyb-mjla-tbya-almya-snaaya-alsna-alawla-24896.txt"
+    },
+    {
+     "title": "الطفولة-- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 381986,
+     "bytes": 673632,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-tfwla-mrkz-msr-almhrwsa-40637.txt"
     },
     {
      "title": "الثريا - الجزء الرابع - السنة السابعة",
@@ -7879,6 +8929,66 @@
      "path": "t/al-thrya-aljz-alraba-alsna-alsabaa-24889.txt"
     },
     {
+     "title": "التجميل عند قدماء المصريين",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 57552,
+     "bytes": 97437,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-tjmyl-and-qdma-almsryyn-40666.txt"
+    },
+    {
+     "title": "التمثيل السياسي بين الخلافة العباسية والدولة البيزنطية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 16243,
+     "bytes": 28308,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-tmthyl-alsyasy-byn-alkhlafa-alabasya-waldwla-albyzntya-40667.txt"
+    },
+    {
+     "title": "التنبيه على غلط الجاهل والنبيه",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 79490,
+     "bytes": 133382,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-tnbyh-ala-ghlt-aljahl-walnbyh-39346.txt"
+    },
+    {
+     "title": "التيار الاسلامى والعلمانية- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 532386,
+     "bytes": 934590,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-tyar-alaslama-walalmanya-mrkz-msr-almhrwsa-40632.txt"
+    },
+    {
+     "title": "تحقيق النصوص ومسؤولية المراجع",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 14494,
+     "bytes": 24368,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/thqyq-alnsws-wmswlya-almraja-39352.txt"
+    },
+    {
      "title": "تلغراف عبد العزيز آل سعود إلى عبدالحميد الثاني - مجلة المنار (7)",
      "author": "العدد المجلد",
      "year": "1905",
@@ -7889,14 +8999,105 @@
      "section": "دوريات ومجلات",
      "collection": "library-part2",
      "path": "t/tlghraf-abd-alazyz-al-sawd-ila-abdalhmyd-althany-mjla-almnar-23936.txt"
+    },
+    {
+     "title": "تقنيات تنقية المياه في المؤلفات العربية الطبية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 34257,
+     "bytes": 59931,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tqnyat-tnqya-almyah-fy-almlfat-alarbya-altbya-39355.txt"
+    },
+    {
+     "title": "تركيا وصراع العلمانية- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 492635,
+     "bytes": 868507,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/trkya-wsraa-alalmanya-mrkz-msr-almhrwsa-40641.txt"
+    },
+    {
+     "title": "تسمية أزواج النبي صلى الله عليه وسلم وأولاده، لمعمر بن المثنى",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 72513,
+     "bytes": 124853,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tsmya-azwaj-alnby-sla-allh-alyh-wslm-wawladh-lmamr-bn-almthn-39353.txt"
+    },
+    {
+     "title": "تطور حرود المتن في المخطوطات الإسلامية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 41707,
+     "bytes": 72169,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/ttwr-hrwd-almtn-fy-almkhtwtat-alislamya-39354.txt"
+    }
+   ]
+  },
+  {
+   "name": "w",
+   "books": 2,
+   "bytes": 180089,
+   "files": [
+    {
+     "title": "وفيات المصريين في العهد الفاطمي لابن الحبال",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 41930,
+     "bytes": 71229,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "w/wfyat-almsryyn-fy-alahd-alfatmy-labn-alhbal-39378.txt"
+    },
+    {
+     "title": "وثائق تاريخية في العهد الأول من حكم الدولة السلجوقية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 61244,
+     "bytes": 108860,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "w/wthaq-tarykhya-fy-alahd-alawl-mn-hkm-aldwla-alsljwqya-39377.txt"
     }
    ]
   },
   {
    "name": "z",
-   "books": 1,
-   "bytes": 141965,
+   "books": 2,
+   "bytes": 941983,
    "files": [
+    {
+     "title": "الزلزال- مركز مصر المحروسة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 453413,
+     "bytes": 800018,
+     "section": "journals",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "z/al-zlzal-mrkz-msr-almhrwsa-40634.txt"
+    },
     {
      "title": "ظلمات واشعة نشر مجلة الهلال مي زيادة",
      "author": "العدد المجلد",
